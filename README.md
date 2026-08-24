@@ -47,6 +47,7 @@ Sustainable micromobility system built in .NET with an integrated AI chatbot, pr
 
 ## 🎓 Education
 
+- **Master's Degree in Computer Science** - University of Milano-Bicocca (09/2026 - In Progress)
 - **BSc in Computer Science and Technologies** — University of Piemonte Orientale (10/2022 – 12/2025)
 - **High School Diploma in Computer Science** — IIS Alessandrini Vittuone (09/2017 – 07/2022)
 
